@@ -1,0 +1,4 @@
+.vscode/
+bin/
+compressed saves.zip
+*.dat
